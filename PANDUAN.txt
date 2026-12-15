@@ -1,0 +1,14 @@
+PANDUAN PASANG (cukup sekali)
+1. github.com: buat repository PRIVATE (centang "Add a README").
+2. Unggah index.html dan vercel.json. Lalu Add file > Create new file untuk
+   api/apk.js dan .github/workflows/build.yml (salin isinya).
+3. GitHub > Settings > Developer settings > Fine-grained tokens: buat token
+   hanya untuk repo itu, izin Contents: Read and write, Actions: Read.
+4. vercel.com: Import repo itu. Di Environment Variables isi:
+   GITHUB_TOKEN = token tadi
+   GITHUB_REPO  = nama-akun/nama-repo
+   KODE_AKSES   = kata sandi buatanmu (panjang, jangan disebar)
+5. Deploy, buka alamat web Vercel kamu. Selesai.
+
+Catatan: jangan pernah menaruh token di index.html. Orang yang tahu kode akses
+bisa menjalankan build di akunmu. Total file aplikasi maksimal sekitar 4 MB.
